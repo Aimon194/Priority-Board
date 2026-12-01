@@ -2,7 +2,7 @@
 
 A lightweight RICE prioritization tool for product engineers and PMs. Score your feature ideas and see what to build first.
 
-**Live demo:** https://YOUR-LIVE-LINK-HERE
+**Live demo:** https://priority-board.netlify.app/
 
 ## What it does
 
